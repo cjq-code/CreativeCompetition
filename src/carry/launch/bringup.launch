@@ -1,0 +1,7 @@
+<launch> 
+    <include file="$(find zoo_robot)/launch/robot_lidar.launch" />
+    <include file="$(find robot_slam)/launch/navigation.launch" />
+
+    <include file="$(find realsense2_camera)/launch/rs_camera.launch" />
+    <include file="$(find carry)/launch/tag_recognize.launch"/>
+</launch>
