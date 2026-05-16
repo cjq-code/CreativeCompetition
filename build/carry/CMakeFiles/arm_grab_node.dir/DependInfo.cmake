@@ -1,0 +1,37 @@
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  "CXX"
+  )
+# The set of files for implicit dependencies of each language:
+set(CMAKE_DEPENDS_CHECK_CXX
+  "/home/bcsh/cy_ws/src/carry/src/arm_grab_1.cpp" "/home/bcsh/cy_ws/build/carry/CMakeFiles/arm_grab_node.dir/src/arm_grab_1.cpp.o"
+  "/home/bcsh/cy_ws/src/carry/src/arm_grab_2.cpp" "/home/bcsh/cy_ws/build/carry/CMakeFiles/arm_grab_node.dir/src/arm_grab_2.cpp.o"
+  )
+set(CMAKE_CXX_COMPILER_ID "GNU")
+
+# Preprocessor definitions for this target.
+set(CMAKE_TARGET_DEFINITIONS_CXX
+  "ROSCONSOLE_BACKEND_LOG4CXX"
+  "ROS_BUILD_SHARED_LIBS=1"
+  "ROS_PACKAGE_NAME=\"carry\""
+  )
+
+# The include file search paths:
+set(CMAKE_CXX_TARGET_INCLUDE_PATH
+  "/home/bcsh/mini2_ws/devel/include"
+  "/home/bcsh/mini2_ws/src/apriltags2_ros/include"
+  "/home/bcsh/mini2_ws/src/apriltags2/include"
+  "/home/bcsh/mini2_ws/src/mini2_arm/include"
+  "/opt/ros/melodic/include"
+  "/opt/ros/melodic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp"
+  "/usr/include/eigen3"
+  "/opt/intel/openvino_2020.3.341/opencv/include"
+  "/usr/include/opencv"
+  )
+
+# Targets to which this target links.
+set(CMAKE_TARGET_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")

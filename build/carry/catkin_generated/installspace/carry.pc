@@ -1,0 +1,8 @@
+prefix=/home/bcsh/cy_ws/install
+
+Name: carry
+Description: Description of carry
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: actionlib actionlib_msgs mini2_arm move_base_msgs roscpp rospy std_msgs tf

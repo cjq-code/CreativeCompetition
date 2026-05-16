@@ -1,7 +1,2 @@
-build/
-devel/
-logs/
-.catkin_tools/
-.vscode/
 *.user
 *.log
