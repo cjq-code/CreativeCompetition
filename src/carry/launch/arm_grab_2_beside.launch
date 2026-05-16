@@ -1,0 +1,4 @@
+<launch>
+  <node pkg="carry" type="arm_grab_2_beside_node" name="arm_grab_2_beside_node" output="screen">
+  </node>
+</launch>
